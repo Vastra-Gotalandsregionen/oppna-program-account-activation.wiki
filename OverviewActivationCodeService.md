@@ -1,6 +1,8 @@
-#sidebar TableOfContents
 
-[[Previous](InstallationAndConfiguration)] [OverviewService [Next]]
+
+1. sidebar TableOfContents
+
+[InstallationAndConfiguration [Previous]] [OverviewService [Next]]
 
 # Introduction 
 
@@ -15,6 +17,6 @@ The activation token is constructed in such a way that it isn't possible to find
   * It can only be used to activate the person invited.
   * It can only be user one time.
 
-The Activation Code Service are primarily used by the backen system ([Mule ESB](http://smwiki.vgregion.se/index.php/Portal_-_Externa_Anv%C3%A4ndare)). 
+The Activation Code Service are primarily used by the backen system ([Mule ESB](http://smwiki.vgregion.se/index.php/Portal_-_Externa_Anv%C3%A4ndare )). 
 
-[[Previous](InstallationAndConfiguration)] [OverviewService [Next]]
+[InstallationAndConfiguration [Previous]] [OverviewService [Next]]

@@ -1,6 +1,8 @@
-#sidebar TableOfContents
 
-[[Next](InviteUser)]
+
+1. sidebar TableOfContents
+
+[InviteUser [Next]]
 
 # Introduction 
 
@@ -9,16 +11,16 @@ Authorization are not handled per se, but user type can be used by the systems t
 
 # The invitation flow 
 
-[[[http://oppna-program-account-activation.googlecode.com/svn/wiki/AA-Workflow.png]]]
+ [ https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/AA-Workflow.png ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/AA-Workflow.png ) 
 
 A manager need to invite a user to a system - this could for instance be a consultant who needs access to an Alfresco Workspace.
- 1. The manager fills out a form with the new user's information - for an external user. The email adress are used as unique identifier.
- 1. A backing service are called which: 
+ 1.  The manager fills out a form with the new user's information - for an external user. The email adress are used as unique identifier.
+ 1.  A backing service are called which: 
     * creates the user
     * generates a new ActivationCode
- 1. Sends an email with the ActivationCode to the specified email adress
- 1. On receiving the email, the invited user can directly click the invite-link to set his/her password.
- 1. A backing service will validate:
+ 1.  Sends an email with the ActivationCode to the specified email adress
+ 1.  On receiving the email, the invited user can directly click the invite-link to set his/her password.
+ 1.  A backing service will validate:
     * the activation code (has it been used, or is it too old)
     * password strength 
     * then, set the user password in the backend-catalog
@@ -26,4 +28,4 @@ A manager need to invite a user to a system - this could for instance be a consu
 
 The manager can re-issue an invite (Notify) that will send the invitation email again. But once the activation code has been used, it cannot be reused again.     
 
-[[Next](InviteUser)]
+[InviteUser [Next]]

@@ -1,6 +1,8 @@
-#sidebar TableOfContents
 
-[[Previous](OverviewClient)] [ActivateUser [Next]]
+
+1. sidebar TableOfContents
+
+[OverviewClient [Previous]] [ActivateUser [Next]]
 
 # Invite user 
 
@@ -14,7 +16,7 @@ Information of person who issues the invitation are saved and can be used as a r
 
 To invite a user you first have to supply a unique identifier for the user and som further information about the user. As unique identifier we use the email adress. This makes it possible to first check if the person invited already exist in the catalog service. 
 
-<img src#"[[http://oppna-program-account-activation.googlecode.com/svn/wiki/InviteUser.png]]" width#"600"/>
+<img src#"https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/InviteUser.png" width"600"/>
 
 The fields marked with (`*`) are mandatory.
 
@@ -40,12 +42,12 @@ It is possible to do some basic configuration of the user invitation process. Th
 
 When logged in as a portal administrator you can enter the edit mode which allows you to add and change systems. A system can be any tool in the organization where a user need an account to acquire access.
 
-<img src#"[[http://oppna-program-account-activation.googlecode.com/svn/wiki/BjudIn1.png]]" width#"400"/>
+<img src#"https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/BjudIn1.png" width"400"/>
 
 By adding or changing an entry the following screen will show:
 
-<img src#"[[http://oppna-program-account-activation.googlecode.com/svn/wiki/Bjudin3.png]]" width#"400"/>
+<img src#"https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/Bjudin3.png" width"400"/>
 
 The title will be shown in the dropdown ("Bjud in till") and the message and URL will be shown to the invited external user when the account has been activated. This provides easy access to the site.
 
-[[Previous](OverviewClient)] [ActivateUser [Next]]
+[OverviewClient [Previous]] [ActivateUser [Next]]

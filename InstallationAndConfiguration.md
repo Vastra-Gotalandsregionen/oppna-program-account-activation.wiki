@@ -1,6 +1,8 @@
-#sidebar TableOfContents
 
-[[Previous](ReinviteUser)] [OverviewActivationCodeService [Next]]
+
+1. sidebar TableOfContents
+
+[ReinviteUser [Previous]] [OverviewActivationCodeService [Next]]
 
 # Introduction 
 
@@ -10,7 +12,7 @@ The configuration can basically be divided into three parts:
   * Database
 
 Backend
-  * [Backend documentation](http://smwiki.vgregion.se/index.php/Portal_-_Externa_Anv%C3%A4ndare)[[[http://oppna-program-account-activation.googlecode.com/svn/wiki/external_link_icon.gif]]]
+  * [Backend documentation](http://smwiki.vgregion.se/index.php/Portal_-_Externa_Anv%C3%A4ndare ) [ https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/external_link_icon.gif ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-account-activation/wiki/external_link_icon.gif ) 
 
 ## LDAP 
 The LDAP configuration can be found in webcomp in the ldap-configuration.properties and security.properties files.
@@ -27,4 +29,4 @@ The tables used are:
   * vgr_activation_external_user_structure (for organization structure)
   * vgr_activation_invite_preferences (for system which users can be invited to)
 
-[[Previous](ReinviteUser)] [OverviewActivationCodeService [Next]]
+[ReinviteUser [Previous]] [OverviewActivationCodeService [Next]]
